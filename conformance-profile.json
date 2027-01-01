@@ -1,0 +1,76 @@
+{
+  "schema_version": "agent-conformance-lab.repository-conformance-profile.v1",
+  "repository": {
+    "full_name": "Footloose9/hermes-agent-self-evolution",
+    "default_branch": "main",
+    "visibility": "public",
+    "role": "owned Hermes Agent self-evolution dogfood track",
+    "publication_status": "proposed",
+    "canonicality": "public-research"
+  },
+  "lineage": {
+    "kind": "original",
+    "upstream_refs": [],
+    "local_changes_summary": "Federation contract metadata only; domain behavior and runtime code are unchanged. Upstream identity is not asserted by this profile.",
+    "reviewed_commit": "cb425f3f722bcbab1b30607c2d03b1a3d3c94815"
+  },
+  "license": {
+    "spdx_expression": null,
+    "license_file": "LICENSE",
+    "reuse_status": "declared-unverified",
+    "notes": "The root LICENSE path was observed. This profile intentionally does not assert a specific SPDX expression without a repository-specific license review."
+  },
+  "boundary": {
+    "public_artifacts": [
+      "source code",
+      "public documentation",
+      "sanitized fixtures and reports where declared",
+      "public governance declarations"
+    ],
+    "excluded_material": [
+      "credentials",
+      "private prompts",
+      "private conversations",
+      "wallet material",
+      "unrestricted endpoints",
+      "unreviewed raw traces"
+    ],
+    "private_dependency": false,
+    "side_effect_policy": "manual-opt-in"
+  },
+  "interfaces": [
+    {
+      "name": "Self-evolution evaluation toolkit",
+      "kind": "python-package",
+      "version_or_revision": "0.1.0",
+      "evidence_status": "observed",
+      "notes": "pyproject.toml declares Python >=3.10, pytest as the dev test dependency, and tests/ as the pytest test path."
+    }
+  ],
+  "evidence": {
+    "classes": [
+      "observed",
+      "reproduced",
+      "derived",
+      "proposed",
+      "unknown"
+    ],
+    "test_commands": [
+      "python3 -m pip install -e .[dev]",
+      "python3 -m pytest -q"
+    ],
+    "last_reviewed_commit": "cb425f3f722bcbab1b30607c2d03b1a3d3c94815",
+    "limitations": [
+      "This is a repository declaration, not external certification.",
+      "Declared commands are contract metadata; this federation contract does not execute them.",
+      "Capabilities remain bounded by the repository revision and declared paths."
+    ]
+  },
+  "governance": {
+    "security_policy": null,
+    "contributing": null,
+    "citation": null,
+    "codeowners": null,
+    "integrity_review": "not-reviewed"
+  }
+}
