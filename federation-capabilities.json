@@ -1,0 +1,50 @@
+{
+  "schema_version": "public-integrity.federation-capabilities.v1",
+  "repository": "Footloose9/hermes-agent-self-evolution",
+  "default_branch": "main",
+  "role": "owned Hermes Agent self-evolution dogfood track",
+  "side_effect_policy": "manual-opt-in",
+  "surfaces": [
+    {
+      "kind": "source",
+      "path": "evolution",
+      "visibility": "public"
+    },
+    {
+      "kind": "tests",
+      "path": "tests",
+      "visibility": "public"
+    },
+    {
+      "kind": "scripts",
+      "path": "scripts",
+      "visibility": "public"
+    },
+    {
+      "kind": "examples",
+      "path": "examples",
+      "visibility": "public"
+    },
+    {
+      "kind": "package",
+      "path": "pyproject.toml",
+      "visibility": "public"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "hermes-agent-self-evolution-tests",
+      "kind": "native-ci",
+      "path": "tests",
+      "command": "python3 -m pytest -q",
+      "runtime": "python3.10+pytest7",
+      "side_effects": "local-output-only"
+    }
+  ],
+  "dogfood": {
+    "mode": "contract-first",
+    "fixture_policy": "central-synthetic-fixtures",
+    "consumer_selection": "central-federation-manifest",
+    "promotion": "never-implicit"
+  }
+}
