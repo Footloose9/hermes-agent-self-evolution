@@ -9,3 +9,5 @@ Status: federation declaration added; this is a working declaration, not a certi
 - Contract mode: exact-head, contract-only
 
 The declaration contains no credentials, private material, promotion authority, or implicit execution permission. Capability commands require separate qualification before any execution is authorized.
+
+Declaration note: synchronized for the federation contract validation gate.
